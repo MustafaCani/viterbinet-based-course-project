@@ -1,0 +1,12 @@
+# Local only
+/notes/
+/paper/
+/proposal_tex/
+/reference_code/
+/report/
+/_to_delete/
+/Project_description.pdf
+
+# Python and MATLAB
+__pycache__/
+*.asv
